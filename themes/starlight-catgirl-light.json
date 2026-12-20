@@ -1,0 +1,62 @@
+{
+  "id": "starlight-catgirl-light",
+  "label": "Starlight Catgirl",
+  "mode": "light",
+  "seeds": {
+    "background": "#f7f4fc",
+    "foreground": "#1f1736",
+    "primary": "#6838c7",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#9c2368",
+    "sidebar": "#efeaf8",
+    "card": "#ffffffe8",
+    "homeGlow": "#7c4dff26",
+    "border": "#5c3ca826",
+    "cardBorder": "#6e47cc3d",
+    "link": "#2c5fd4",
+    "success": "#0f7a5a",
+    "warning": "#9e6400",
+    "error": "#be2260",
+    "sidebarStrong": "#e8e0f5",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#5c3ca84d",
+    "cardBorderStrong": "#6e47cc66"
+  },
+  "syntax": {
+    "comment": "#695c8c",
+    "punctuation": "#564a78",
+    "property": "#6633b8",
+    "deleted": "#be2260",
+    "inserted": "#0f7a5a",
+    "tag": "#b5246b",
+    "constant": "#965c00",
+    "number": "#a65300",
+    "string": "#127359",
+    "attrName": "#7535c9",
+    "builtin": "#2458c4",
+    "operator": "#962b7e",
+    "variable": "#1f1736",
+    "attrValue": "#127359",
+    "keyword": "#6838c7",
+    "function": "#2557c7",
+    "className": "#8f5900",
+    "regex": "#b02568"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.webp",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chat": {
+      "src": "assets/chat-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
